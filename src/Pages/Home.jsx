@@ -10,6 +10,9 @@ const Home = () => {
       <Main/>
 
     </header>
+
+
+
   </div>;
 };
 

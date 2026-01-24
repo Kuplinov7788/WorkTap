@@ -4,6 +4,7 @@ import "./index.css";
 import App from "./App.jsx";
 import Home from "./Pages/Home.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Chat from "./Pages/Chat.jsx";
 
 const router = createBrowserRouter([
   {
@@ -15,9 +16,10 @@ const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "/Work",
-        element: <Home />,
+        path: "/Chat",
+        element: <Chat />,
       },
+
     ],
   },
 ]);

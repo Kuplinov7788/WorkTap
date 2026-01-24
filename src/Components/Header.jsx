@@ -62,7 +62,7 @@ const Header = () => {
         <div className="max-w-full w-[85%] mx-auto ">
           <div className="flex items-center justify-between ">
             <Link to="/">
-              <img src={logo} alt="" /> 
+              <img src={logo} alt="" />
             </Link>
 
             <ul className='flex gap-10'>
@@ -94,7 +94,7 @@ const Header = () => {
                     <p className='text-[18px]'>Ворк — единица работы продавца, которую можно купить как товар в магазине </p>
 
                   <div className='bg-seri rounded-full flex w-[450px] justify-between items-center '>
-                    
+
                     <input className='p-4  w-full focus:outline-none' placeholder='Что нужно сделать?' type="text" />
 
                     <button className='bg-orang py-3 rounded-full text-5 font-medium text-white px-10 mr-1'>Найти</button>
