@@ -8,6 +8,7 @@ import Chat from "./Pages/Chat.jsx";
 import Authorization from "./Pages/Authorization.jsx";
 import Profile from "./Pages/Profile.jsx";
 import Work from "./Pages/Work.jsx";
+import Moizakazi from "./Pages/moizakazi.jsx";
 
 const router = createBrowserRouter([
   {
@@ -34,6 +35,10 @@ const router = createBrowserRouter([
         path: "/auth",
         element: <Authorization />,
       },
+      {
+        path:'/Zakazi',
+        element:<Moizakazi/>
+      }
     ],
   },
 ]);
