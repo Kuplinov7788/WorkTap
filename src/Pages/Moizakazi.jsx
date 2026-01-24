@@ -1,6 +1,6 @@
 import React from 'react'
 
-const moizakazi = () => {
+const Moizakazi = () => {
   return (
      
 <div className="bg-gray-50 min-h-screen py-8">
@@ -216,4 +216,4 @@ const moizakazi = () => {
   )
 }
 
-export default moizakazi
+export default Moizakazi

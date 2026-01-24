@@ -4,6 +4,7 @@ import "./index.css";
 import App from "./App.jsx";
 import Home from "./Pages/Home.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Moizakazi from "./Pages/moizakazi.jsx";
 
 const router = createBrowserRouter([
   {
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
         path: "/Work",
         element: <Home />,
       },
+      {
+        path:'/Zakazi',
+        element:<Moizakazi/>
+      }
     ],
   },
 ]);
