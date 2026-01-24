@@ -13,17 +13,14 @@ const categories = [
 const Header = () => {
   return (
     <>
-      {/* NAVBAR */}
       <nav className="bg-white shadow-sm px-6 py-3 flex items-center justify-between">
-        {/* Logo */}
-        <div className="flex items-center space-x-3">
+       <div className="flex items-center space-x-3">
           <div className="w-8 h-8 bg-green-500 rounded flex items-center justify-center text-white font-bold">
             WT
           </div>
           <span className="font-semibold text-lg">worktap</span>
         </div>
 
-        {/* Menu */}
         <ul className="hidden md:flex space-x-6 text-gray-700 font-medium">
           <li className="hover:text-green-500 cursor-pointer">Биржа</li>
           <li className="hover:text-green-500 cursor-pointer">Ворки</li>
@@ -33,7 +30,6 @@ const Header = () => {
           </li>
         </ul>
 
-        {/* Right side */}
         <div className="flex items-center space-x-4">
           {[1, 2, 3].map((_, i) => (
             <button
@@ -52,7 +48,6 @@ const Header = () => {
             </button>
           ))}
 
-          {/* Profile */}
           <div className="flex items-center space-x-2 cursor-pointer">
             <span className="text-gray-700 font-medium">
               Ернар Ибрагимов
@@ -66,7 +61,6 @@ const Header = () => {
         </div>
       </nav>
 
-      {/* HERO */}
       <section className="min-h-screen flex flex-col items-center justify-center bg-gray-50 px-4">
         <h1 className="text-3xl md:text-5xl font-bold text-center max-w-4xl leading-tight mb-8">
           Ищите и находите подходящую работу среди{" "}
@@ -74,7 +68,6 @@ const Header = () => {
           что Вы способны!
         </h1>
 
-        {/* Search */}
         <div className="w-full max-w-xl mb-16">
           <label className="flex items-center gap-2 bg-white shadow-md rounded-full px-5 py-3">
             <svg
@@ -97,7 +90,6 @@ const Header = () => {
         </div>
       </section>
 
-      {/* CATEGORIES */}
       <section className="bg-gray-50 py-16 px-4 text-center">
         <div className="flex flex-wrap justify-center gap-3 mb-10">
           {categories.map((item, index) => (

@@ -71,16 +71,13 @@ const Header = () => {
           key={item.id}
           className="bg-white rounded-xl border border-gray-100 p-5 flex items-center justify-between hover:shadow-md transition"
         >
-          {/* LEFT */}
           <div className="flex items-center gap-4">
-            {/* Avatar */}
             <img
               src={item.img}
               alt={item.name}
               className="w-12 h-12 rounded-full object-cover"
             />
 
-            {/* Text */}
             <div>
               <h3 className="font-semibold text-gray-900">
                 {item.title}
@@ -97,7 +94,6 @@ const Header = () => {
             </div>
           </div>
 
-          {/* RIGHT */}
           <div className="text-right">
             <p className="text-green-500 font-semibold text-sm">
               Бюджет: 50 000 ₸
