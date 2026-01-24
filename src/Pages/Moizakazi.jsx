@@ -2,7 +2,7 @@ import React from 'react'
 
 const moizakazi = () => {
   return (
-    
+     
 <div className="bg-gray-50 min-h-screen py-8">
     <div className="max-w-[900px] mx-auto px-4">
       
