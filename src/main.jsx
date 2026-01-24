@@ -5,6 +5,7 @@ import App from "./App.jsx";
 import Home from "./Pages/Home.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Chat from "./Pages/Chat.jsx";
+import Authorization from "./Pages/Authorization.jsx";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,10 @@ const router = createBrowserRouter([
         path: "/Chat",
         element: <Chat />,
       },
+      {
+        path:"/auth",
+        element:<Authorization/>
+      }
 
     ],
   },
