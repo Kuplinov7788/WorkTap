@@ -178,7 +178,6 @@ const Moizakazi = () => {
           <li>FAQ</li>
         </ul>
       </div>
-
     
       <div>
         <h4 className="font-semibold mb-4">Follow</h4>
@@ -205,9 +204,11 @@ const Moizakazi = () => {
     </div>
 
 
+
     <div className="text-center text-xs text-gray-500 mt-10">
       Copyright © 2021 | WorkTap - Worktap.KZ. All Rights Reserved
     </div>
+
 
   </div>
 </footer>
