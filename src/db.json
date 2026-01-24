@@ -1,0 +1,244 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Дизайн сайта",
+      "price": "50 000",
+      "image": "/img/workspace.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Екатерина Иванова",
+        "projects": 45,
+        "avatar": "/img/avatar.jpg"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Разработка мобильного приложения",
+      "price": "70 000",
+      "image": "/img/mobile_app.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Александр Петров",
+        "projects": 30,
+        "avatar": "/img/alex_avatar.jpg"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Создание логотипа",
+      "price": "15 000",
+      "image": "/img/logo.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Мария Смирнова",
+        "projects": 20,
+        "avatar": "/img/maria_avatar.jpg"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Разработка веб-приложения",
+      "price": "90 000",
+      "image": "/img/web_app.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Иван Кузнецов",
+        "projects": 50,
+        "avatar": "/img/ivan_avatar.jpg"
+      }
+    },
+    {
+      "id": 5,
+      "title": "SEO-оптимизация",
+      "price": "25 000",
+      "image": "/img/seo.jpg",
+      "rating": 3,
+      "author": {
+        "name": "Ольга Федорова",
+        "projects": 15,
+        "avatar": "/img/olga_avatar.jpg"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Копирайтинг",
+      "price": "10 000",
+      "image": "/img/copywriting.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Сергей Иванов",
+        "projects": 10,
+        "avatar": "/img/sergey_avatar.jpg"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Создание контента",
+      "price": "20 000",
+      "image": "/img/content_creation.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Елена Кузьмина",
+        "projects": 25,
+        "avatar": "/img/elena_avatar.jpg"
+      }
+    },
+    {
+      "id": 8,
+      "title": "Анализ данных",
+      "price": "40 000",
+      "image": "/img/data_analysis.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Дмитрий Соловьев",
+        "projects": 35,
+        "avatar": "/img/dmitry_avatar.jpg"
+      }
+    },
+    {
+      "id": 9,
+      "title": "Настройка рекламы",
+      "price": "30 000",
+      "image": "/img/advertising.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Анна Васильева",
+        "projects": 28,
+        "avatar": "/img/anna_avatar.jpg"
+      }
+    },
+    {
+      "id": 10,
+      "title": "Разработка UI/UX",
+      "price": "55 000",
+      "image": "/img/uiux.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Игорь Смирнов",
+        "projects": 40,
+        "avatar": "/img/igor_avatar.jpg"
+      }
+    },
+    {
+      "id": 11,
+      "title": "Создание сайта на WordPress",
+      "price": "45 000",
+      "image": "/img/wordpress.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Татьяна Ковалева",
+        "projects": 22,
+        "avatar": "/img/tatiana_avatar.jpg"
+      }
+    },
+    {
+      "id": 12,
+      "title": "Фотосъемка",
+      "price": "35 000",
+      "image": "/img/photography.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Роман Петров",
+        "projects": 18,
+        "avatar": "/img/roman_avatar.jpg"
+      }
+    },
+    {
+      "id": 13,
+      "title": "Видеомонтаж",
+      "price": "60 000",
+      "image": "/img/video_editing.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Светлана Григорьева",
+        "projects": 12,
+        "avatar": "/img/svetlana_avatar.jpg"
+      }
+    },
+    {
+      "id": 14,
+      "title": "Разработка чат-ботов",
+      "price": "75 000",
+      "image": "/img/chatbot.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Алексей Сидоров",
+        "projects": 30,
+        "avatar": "/img/alexey_avatar.jpg"
+      }
+    },
+    {
+      "id": 15,
+      "title": "Создание презентаций",
+      "price": "20 000",
+      "image": "/img/presentations.jpg",
+      "rating": 3,
+      "author": {
+        "name": "Кирилл Олейник",
+        "projects": 10,
+        "avatar": "/img/kirill_avatar.jpg"
+      }
+    },
+    {
+      "id": 16,
+      "title": "Разработка игр",
+      "price": "100 000",
+      "image": "/img/game_development.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Виктория Лебедева",
+        "projects": 50,
+        "avatar": "/img/victoria_avatar.jpg"
+      }
+    },
+    {
+      "id": 17,
+      "title": "Консалтинг",
+      "price": "80 000",
+      "image": "/img/consulting.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Наталья Романова",
+        "projects": 25,
+        "avatar": "/img/natalia_avatar.jpg"
+      }
+    },
+    {
+      "id": 18,
+      "title": "Разработка API",
+      "price": "65 000",
+      "image": "/img/api_development.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Станислав Кулагин",
+        "projects": 15,
+        "avatar": "/img/stanislav_avatar.jpg"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Создание интернет-магазина",
+      "price": "90 000",
+      "image": "/img/ecommerce.jpg",
+      "rating": 5,
+      "author": {
+        "name": "Валентина Сергеева",
+        "projects": 27,
+        "avatar": "/img/valentina_avatar.jpg"
+      }
+    },
+    {
+      "id": 20,
+      "title": "Разработка системы управления",
+      "price": "85 000",
+      "image": "/img/management_system.jpg",
+      "rating": 4,
+      "author": {
+        "name": "Григорий Петров",
+        "projects": 22,
+        "avatar": "/img/grigory_avatar.jpg"
+      }
+    }
+  ]
+}

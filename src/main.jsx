@@ -6,6 +6,8 @@ import Home from "./Pages/Home.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Chat from "./Pages/Chat.jsx";
 import Authorization from "./Pages/Authorization.jsx";
+import Profile from "./Pages/Profile.jsx";
+import Work from "./Pages/Work.jsx";
 
 const router = createBrowserRouter([
   {
@@ -21,6 +23,14 @@ const router = createBrowserRouter([
         element: <Chat />,
       },
       {
+        path: "/Work",
+        element:  <Work/>,
+      },
+      {
+        path: "/Profile",
+        element: <Profile />,
+      },
+      {
         path:"/auth",
         element:<Authorization/>
       }
@@ -29,7 +39,7 @@ const router = createBrowserRouter([
   },
 ]);
 createRoot(document.getElementById("root")).render(
-  <StrictMode>
+  <>
     <RouterProvider router={router} />
-  </StrictMode>,
+  </>,
 );

@@ -5,6 +5,7 @@ import Authorization from "./Pages/Authorization";
 const App = () => {
   return (
     <div>
+      
       <Outlet />
     </div>
   );
