@@ -1,23 +1,26 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const UserList = () => {
   return (
-    <div>
-      <ul>
+    <div className="">
+      <ul className="flex items-center justify-around">
         <li>
-          <Link>Биржа</Link>
+          <Link to="/Birja">Биржа</Link>
         </li>
         <li>
-          <Link>Ворки</Link>
+          <Link to="/Work">Ворки</Link>
         </li>
         <li>
-          <Link>Profil</Link>
+          <Link to="/Profile">Профиль</Link>
         </li>
         <li>
-          <Link>Создать ворк</Link>
+          <Link to="/CreateWork">Создать ворк</Link>
         </li>
         <li>
-          <Link>Moi zakazi</Link>
+          <Link to="/Chat">Чат</Link>
+        </li>
+        <li>
         </li>
       </ul>
     </div>
