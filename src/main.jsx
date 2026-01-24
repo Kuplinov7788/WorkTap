@@ -5,6 +5,7 @@ import App from "./App.jsx";
 import Home from "./Pages/Home.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Profile from "./Pages/Profile.jsx";
+import Work from "./Pages/Work.jsx";
 
 const router = createBrowserRouter([
   {
@@ -17,7 +18,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/Work",
-        element: <Home />,
+        element:  <Work/>,
       },
       {
         path: "/Profile",
