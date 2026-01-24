@@ -24,17 +24,16 @@ const router = createBrowserRouter([
       },
       {
         path: "/Work",
-        element:  <Work/>,
+        element: <Work />,
       },
       {
         path: "/Profile",
         element: <Profile />,
       },
       {
-        path:"/auth",
-        element:<Authorization/>
-      }
-
+        path: "/auth",
+        element: <Authorization />,
+      },
     ],
   },
 ]);
