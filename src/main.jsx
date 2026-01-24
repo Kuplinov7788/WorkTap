@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import Home from "./Pages/Home.jsx";
+import Work from "./Pages/Work.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 const router = createBrowserRouter([
@@ -15,9 +16,9 @@ const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "/Work",
-        element: <Home />,
-      },
+        path: "/work",
+        element: <Work/> ,
+      }
     ],
   },
 ]);
