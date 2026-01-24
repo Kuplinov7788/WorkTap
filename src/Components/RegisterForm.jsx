@@ -1,18 +1,14 @@
 import React, { useState } from 'react'
+import logo from '../assets/image 3.png'
 
 const RegisterForm = () => {
   const [userType, setUserType] = useState('executor')
 
   return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4 overflow-hidden">
+    <div className="pl-[250px] w-[509px] min-h-screen flex items-center justify-center p-4 overflow-hidden">
       <div className="w-full max-w-[509px]">
         {/* Logo */}
-        <div className="flex items-center gap-2 mb-12">
-          <div className="w-10 h-10 bg-emerald-500 rounded flex items-center justify-center">
-            <span className="text-white font-bold text-xl">WT</span>
-          </div>
-          <span className="text-2xl font-semibold text-gray-800">worktap</span>
-        </div>
+      <img src={logo} alt="" />
 
         {/* Header */}
         <div className="mb-8">
